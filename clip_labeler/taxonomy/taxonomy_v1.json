@@ -1,0 +1,1582 @@
+{
+  "taxonomy_id": "clip-labeler.video-tags",
+  "taxonomy_version": 1,
+  "schema_version": "1.0",
+  "main_tags": [
+    {
+      "id": "main_tags.sex",
+      "code": "sex",
+      "display_name": "Sex",
+      "group": "Misc",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.student",
+      "code": "student",
+      "display_name": "Student",
+      "group": "Misc",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.blowjob",
+      "code": "blowjob",
+      "display_name": "Blowjob",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.use_mouth",
+      "code": "use_mouth",
+      "display_name": "Use Mouth",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.facial",
+      "code": "facial",
+      "display_name": "Facial",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.lick_ass",
+      "code": "lick_ass",
+      "display_name": "Lick Ass",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.lick_pussy",
+      "code": "lick_pussy",
+      "display_name": "Lick Pussy",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.fuck_ass",
+      "code": "fuck_ass",
+      "display_name": "Fuck Ass",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.fuck_pussy",
+      "code": "fuck_pussy",
+      "display_name": "Fuck Pussy",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.finger_ass",
+      "code": "finger_ass",
+      "display_name": "Finger Ass",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.finger_pussy",
+      "code": "finger_pussy",
+      "display_name": "Finger Pussy",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.fuck_boobs",
+      "code": "fuck_boobs",
+      "display_name": "Fuck Boobs",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.fuck_thighs",
+      "code": "fuck_thighs",
+      "display_name": "Fuck Thighs",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.player_masturbate",
+      "code": "player_masturbate",
+      "display_name": "Player Masturbate",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.handjob",
+      "code": "handjob",
+      "display_name": "Handjob",
+      "group": "Player Sexual Acts",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cumshot",
+      "code": "cumshot",
+      "display_name": "Cumshot",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cumshot_thighs",
+      "code": "cumshot_thighs",
+      "display_name": "Cumshot Thighs",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cumshot_pussy",
+      "code": "cumshot_pussy",
+      "display_name": "Cumshot Pussy",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.creampie_pussy",
+      "code": "creampie_pussy",
+      "display_name": "Creampie Pussy",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cumshot_ass",
+      "code": "cumshot_ass",
+      "display_name": "Cumshot Ass",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.creampie_ass",
+      "code": "creampie_ass",
+      "display_name": "Creampie Ass",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.creampie_mouth",
+      "code": "creampie_mouth",
+      "display_name": "Creampie Mouth",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cumshot_boobs",
+      "code": "cumshot_boobs",
+      "display_name": "Cumshot Boobs",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cum_in_panties",
+      "code": "cum_in_panties",
+      "display_name": "Cum In Panties",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.grope_thighs",
+      "code": "grope_thighs",
+      "display_name": "Grope Thighs",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.grope_ass",
+      "code": "grope_ass",
+      "display_name": "Grope Ass",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.grope_pussy",
+      "code": "grope_pussy",
+      "display_name": "Grope Pussy",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.grope_boobs",
+      "code": "grope_boobs",
+      "display_name": "Grope Boobs",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.slap_ass",
+      "code": "slap_ass",
+      "display_name": "Slap Ass",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.spank_ass",
+      "code": "spank_ass",
+      "display_name": "Spank Ass",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.paddle_ass",
+      "code": "paddle_ass",
+      "display_name": "Paddle Ass",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.wedgie",
+      "code": "wedgie",
+      "display_name": "Wedgie",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.tease_ass",
+      "code": "tease_ass",
+      "display_name": "Tease Ass",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.tease_clit",
+      "code": "tease_clit",
+      "display_name": "Tease Clit",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.slap_boobs",
+      "code": "slap_boobs",
+      "display_name": "Slap Boobs",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.kiss",
+      "code": "kiss",
+      "display_name": "Kiss",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.rimjob",
+      "code": "rimjob",
+      "display_name": "Rimjob",
+      "group": "Girl-Doing Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.masturbate",
+      "code": "masturbate",
+      "display_name": "Masturbate",
+      "group": "Girl-Doing Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.orgasm",
+      "code": "orgasm",
+      "display_name": "Orgasm",
+      "group": "Girl-Doing Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.wear_cum_panties",
+      "code": "wear_cum_panties",
+      "display_name": "Wear Cum Panties",
+      "group": "Girl-Doing Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.remove_buttplug",
+      "code": "remove_buttplug",
+      "display_name": "Remove Buttplug",
+      "group": "Buttplug Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.insert_buttplug",
+      "code": "insert_buttplug",
+      "display_name": "Insert Buttplug",
+      "group": "Buttplug Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.gloryhole_blowjob",
+      "code": "gloryhole_blowjob",
+      "display_name": "Gloryhole Blowjob",
+      "group": "Gloryhole Activities",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.gloryhole_creampie_mouth",
+      "code": "gloryhole_creampie_mouth",
+      "display_name": "Gloryhole Creampie Mouth",
+      "group": "Gloryhole Activities",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.gloryhole_fuck_pussy",
+      "code": "gloryhole_fuck_pussy",
+      "display_name": "Gloryhole Fuck Pussy",
+      "group": "Gloryhole Activities",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.gloryhole_creampie_pussy",
+      "code": "gloryhole_creampie_pussy",
+      "display_name": "Gloryhole Creampie Pussy",
+      "group": "Gloryhole Activities",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.anal_lesson",
+      "code": "anal_lesson",
+      "display_name": "Anal Lesson",
+      "group": "Classroom Lessons",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.oral_lesson",
+      "code": "oral_lesson",
+      "display_name": "Oral Lesson",
+      "group": "Classroom Lessons",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.vaginal_lesson",
+      "code": "vaginal_lesson",
+      "display_name": "Vaginal Lesson",
+      "group": "Classroom Lessons",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.girl_aroused_reaction",
+      "code": "girl_aroused_reaction",
+      "display_name": "Girl Aroused Reaction",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.tease_lower",
+      "code": "tease_lower",
+      "display_name": "Tease Lower",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.tease_upper",
+      "code": "tease_upper",
+      "display_name": "Tease Upper",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.lotion_rub",
+      "code": "lotion_rub",
+      "display_name": "Lotion Rub",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.flash_boobs",
+      "code": "flash_boobs",
+      "display_name": "Flash Boobs",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.flash_pussy",
+      "code": "flash_pussy",
+      "display_name": "Flash Pussy",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.flash_ass",
+      "code": "flash_ass",
+      "display_name": "Flash Ass",
+      "group": "Miscellaneous Actions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cum_on_food",
+      "code": "cum_on_food",
+      "display_name": "Cum On Food",
+      "group": "Food & Drink Interactions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cum_in_coffee",
+      "code": "cum_in_coffee",
+      "display_name": "Cum In Coffee",
+      "group": "Food & Drink Interactions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.drink_coffee",
+      "code": "drink_coffee",
+      "display_name": "Drink Coffee",
+      "group": "Food & Drink Interactions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cum_in_drink",
+      "code": "cum_in_drink",
+      "display_name": "Cum In Drink",
+      "group": "Food & Drink Interactions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.milk_in_coffee",
+      "code": "milk_in_coffee",
+      "display_name": "Milk In Coffee",
+      "group": "Food & Drink Interactions",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.golden_shower",
+      "code": "golden_shower",
+      "display_name": "Golden Shower",
+      "group": "Pee Fetish Tags",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.reverse_shower",
+      "code": "reverse_shower",
+      "display_name": "Reverse Shower",
+      "group": "Pee Fetish Tags",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.pee",
+      "code": "pee",
+      "display_name": "Pee",
+      "group": "Pee Fetish Tags",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.suck_fingers",
+      "code": "suck_fingers",
+      "display_name": "Suck Fingers",
+      "group": "Expansion Content Tags",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.suck_nipples",
+      "code": "suck_nipples",
+      "display_name": "Suck Nipples",
+      "group": "Expansion Content Tags",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.suck_toes",
+      "code": "suck_toes",
+      "display_name": "Suck Toes",
+      "group": "Expansion Content Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_outer",
+      "code": "remove_outer",
+      "display_name": "Remove Outer",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_upper",
+      "code": "remove_upper",
+      "display_name": "Remove Upper",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_bra",
+      "code": "remove_bra",
+      "display_name": "Remove Bra",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_lower",
+      "code": "remove_lower",
+      "display_name": "Remove Lower",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_panties",
+      "code": "remove_panties",
+      "display_name": "Remove Panties",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_socks",
+      "code": "remove_socks",
+      "display_name": "Remove Socks",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_shoes",
+      "code": "remove_shoes",
+      "display_name": "Remove Shoes",
+      "group": "Player Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_dress",
+      "code": "remove_dress",
+      "display_name": "Remove Dress",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_onepiece",
+      "code": "remove_onepiece",
+      "display_name": "Remove Onepiece",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_shirt",
+      "code": "remove_shirt",
+      "display_name": "Remove Shirt",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_jeans",
+      "code": "remove_jeans",
+      "display_name": "Remove Jeans",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_leggings",
+      "code": "remove_leggings",
+      "display_name": "Remove Leggings",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_skirt",
+      "code": "remove_skirt",
+      "display_name": "Remove Skirt",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_shorts",
+      "code": "remove_shorts",
+      "display_name": "Remove Shorts",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_stockings",
+      "code": "remove_stockings",
+      "display_name": "Remove Stockings",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_pantyhose",
+      "code": "remove_pantyhose",
+      "display_name": "Remove Pantyhose",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_sneakers",
+      "code": "remove_sneakers",
+      "display_name": "Remove Sneakers",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_heels",
+      "code": "remove_heels",
+      "display_name": "Remove Heels",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.remove_flats",
+      "code": "remove_flats",
+      "display_name": "Remove Flats",
+      "group": "Player Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_outer",
+      "code": "strip_outer",
+      "display_name": "Strip Outer",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_upper",
+      "code": "strip_upper",
+      "display_name": "Strip Upper",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_bra",
+      "code": "strip_bra",
+      "display_name": "Strip Bra",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_lower",
+      "code": "strip_lower",
+      "display_name": "Strip Lower",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_panties",
+      "code": "strip_panties",
+      "display_name": "Strip Panties",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_socks",
+      "code": "strip_socks",
+      "display_name": "Strip Socks",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_shoes",
+      "code": "strip_shoes",
+      "display_name": "Strip Shoes",
+      "group": "Girl Self-Removing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_dress",
+      "code": "strip_dress",
+      "display_name": "Strip Dress",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_onepiece",
+      "code": "strip_onepiece",
+      "display_name": "Strip Onepiece",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_shirt",
+      "code": "strip_shirt",
+      "display_name": "Strip Shirt",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_jeans",
+      "code": "strip_jeans",
+      "display_name": "Strip Jeans",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_leggings",
+      "code": "strip_leggings",
+      "display_name": "Strip Leggings",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_skirt",
+      "code": "strip_skirt",
+      "display_name": "Strip Skirt",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_shorts",
+      "code": "strip_shorts",
+      "display_name": "Strip Shorts",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_stockings",
+      "code": "strip_stockings",
+      "display_name": "Strip Stockings",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.strip_pantyhose",
+      "code": "strip_pantyhose",
+      "display_name": "Strip Pantyhose",
+      "group": "Girl Self-Removing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_outer",
+      "code": "tear_outer",
+      "display_name": "Tear Outer",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_upper",
+      "code": "tear_upper",
+      "display_name": "Tear Upper",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_bra",
+      "code": "tear_bra",
+      "display_name": "Tear Bra",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_lower",
+      "code": "tear_lower",
+      "display_name": "Tear Lower",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_panties",
+      "code": "tear_panties",
+      "display_name": "Tear Panties",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_socks",
+      "code": "tear_socks",
+      "display_name": "Tear Socks",
+      "group": "Player Tearing Clothing",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_dress",
+      "code": "tear_dress",
+      "display_name": "Tear Dress",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_onepiece",
+      "code": "tear_onepiece",
+      "display_name": "Tear Onepiece",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_shirt",
+      "code": "tear_shirt",
+      "display_name": "Tear Shirt",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_jeans",
+      "code": "tear_jeans",
+      "display_name": "Tear Jeans",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_leggings",
+      "code": "tear_leggings",
+      "display_name": "Tear Leggings",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_skirt",
+      "code": "tear_skirt",
+      "display_name": "Tear Skirt",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_shorts",
+      "code": "tear_shorts",
+      "display_name": "Tear Shorts",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_stockings",
+      "code": "tear_stockings",
+      "display_name": "Tear Stockings",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "clothing_based_main_tags.tear_pantyhose",
+      "code": "tear_pantyhose",
+      "display_name": "Tear Pantyhose",
+      "group": "Player Tearing Specific",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.pinch_nipple",
+      "code": "pinch_nipple",
+      "display_name": "Pinch Nipple",
+      "group": "Groping & Touching",
+      "status": "active"
+    },
+    {
+      "id": "main_tags.cum_on_panties",
+      "code": "cum_on_panties",
+      "display_name": "Cum On Panties",
+      "group": "Player Cumshots & Creampies",
+      "status": "active"
+    }
+  ],
+  "general_sub_tags": [
+    {
+      "id": "clothing_tags.bare",
+      "code": "bare",
+      "display_name": "Bare",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.clothed",
+      "code": "clothed",
+      "display_name": "Clothed",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.bot",
+      "code": "bot",
+      "display_name": "Bot",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.nobot",
+      "code": "nobot",
+      "display_name": "Nobot",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.top",
+      "code": "top",
+      "display_name": "Top",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.notop",
+      "code": "notop",
+      "display_name": "Notop",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.bra",
+      "code": "bra",
+      "display_name": "Bra",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.nobra",
+      "code": "nobra",
+      "display_name": "Nobra",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.panty",
+      "code": "panty",
+      "display_name": "Panty",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.nopanty",
+      "code": "nopanty",
+      "display_name": "Nopanty",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.buttplug",
+      "code": "buttplug",
+      "display_name": "Buttplug",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.lingerie",
+      "code": "lingerie",
+      "display_name": "Lingerie",
+      "group": "Generic Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.hoodie",
+      "code": "hoodie",
+      "display_name": "Hoodie",
+      "group": "Outer Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.jacket",
+      "code": "jacket",
+      "display_name": "Jacket",
+      "group": "Outer Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.corset",
+      "code": "corset",
+      "display_name": "Corset",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.dress",
+      "code": "dress",
+      "display_name": "Dress",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.onepiece",
+      "code": "onepiece",
+      "display_name": "Onepiece",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.shirt",
+      "code": "shirt",
+      "display_name": "Shirt",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.transparent_dress",
+      "code": "transparent_dress",
+      "display_name": "Transparent Dress",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.transparent_upper",
+      "code": "transparent_upper",
+      "display_name": "Transparent Upper",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.cheerleader_top",
+      "code": "cheerleader_top",
+      "display_name": "Cheerleader Top",
+      "group": "Upper Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.jeans",
+      "code": "jeans",
+      "display_name": "Jeans",
+      "group": "Lower Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.leggings",
+      "code": "leggings",
+      "display_name": "Leggings",
+      "group": "Lower Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.shorts",
+      "code": "shorts",
+      "display_name": "Shorts",
+      "group": "Lower Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.skirt",
+      "code": "skirt",
+      "display_name": "Skirt",
+      "group": "Lower Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.cheerleader_skirt",
+      "code": "cheerleader_skirt",
+      "display_name": "Cheerleader Skirt",
+      "group": "Lower Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.transparent_panty",
+      "code": "transparent_panty",
+      "display_name": "Transparent Panty",
+      "group": "Panty Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.fishnet",
+      "code": "fishnet",
+      "display_name": "Fishnet",
+      "group": "Legs Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.pantyhose",
+      "code": "pantyhose",
+      "display_name": "Pantyhose",
+      "group": "Legs Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.stockings",
+      "code": "stockings",
+      "display_name": "Stockings",
+      "group": "Legs Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.br_i",
+      "code": "br_i",
+      "display_name": "Br I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.bu_i",
+      "code": "bu_i",
+      "display_name": "Bu I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.lo_i",
+      "code": "lo_i",
+      "display_name": "Lo I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.ou_i",
+      "code": "ou_i",
+      "display_name": "Ou I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.pa_i",
+      "code": "pa_i",
+      "display_name": "Pa I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.sh_i",
+      "code": "sh_i",
+      "display_name": "Sh I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.so_i",
+      "code": "so_i",
+      "display_name": "So I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "clothing_tags.up_i",
+      "code": "up_i",
+      "display_name": "Up I",
+      "group": "Ignore Tags",
+      "status": "active"
+    },
+    {
+      "id": "corruption_level.conservative",
+      "code": "conservative",
+      "display_name": "Conservative",
+      "group": "corruption_level",
+      "status": "active"
+    },
+    {
+      "id": "corruption_level.slut",
+      "code": "slut",
+      "display_name": "Slut",
+      "group": "corruption_level",
+      "status": "active"
+    },
+    {
+      "id": "corruption_level.whore",
+      "code": "whore",
+      "display_name": "Whore",
+      "group": "corruption_level",
+      "status": "active"
+    },
+    {
+      "id": "corruption_level.u_whore",
+      "code": "u_whore",
+      "display_name": "U Whore",
+      "group": "corruption_level",
+      "status": "active"
+    },
+    {
+      "id": "participants.tp_fem",
+      "code": "tp_fem",
+      "display_name": "Tp Fem",
+      "group": "participants",
+      "status": "active"
+    },
+    {
+      "id": "participants.tp_male",
+      "code": "tp_male",
+      "display_name": "Tp Male",
+      "group": "participants",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.bathroom",
+      "code": "bathroom",
+      "display_name": "Bathroom",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.bar",
+      "code": "bar",
+      "display_name": "Bar",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.beach",
+      "code": "beach",
+      "display_name": "Beach",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.cafeteria",
+      "code": "cafeteria",
+      "display_name": "Cafeteria",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.class",
+      "code": "class",
+      "display_name": "Class",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.clinic",
+      "code": "clinic",
+      "display_name": "Clinic",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.coffee_shop",
+      "code": "coffee_shop",
+      "display_name": "Coffee Shop",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.home",
+      "code": "home",
+      "display_name": "Home",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.locker_room",
+      "code": "locker_room",
+      "display_name": "Locker Room",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.mall",
+      "code": "mall",
+      "display_name": "Mall",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.office",
+      "code": "office",
+      "display_name": "Office",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.park",
+      "code": "park",
+      "display_name": "Park",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.pier",
+      "code": "pier",
+      "display_name": "Pier",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.shower",
+      "code": "shower",
+      "display_name": "Shower",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.lounge",
+      "code": "lounge",
+      "display_name": "Lounge",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "location_tags.bedroom",
+      "code": "bedroom",
+      "display_name": "Bedroom",
+      "group": "location_tags",
+      "status": "active"
+    },
+    {
+      "id": "thirdparty_tags.dildo",
+      "code": "dildo",
+      "display_name": "Dildo",
+      "group": "thirdparty_tags",
+      "status": "active"
+    },
+    {
+      "id": "thirdparty_tags.vibrator",
+      "code": "vibrator",
+      "display_name": "Vibrator",
+      "group": "thirdparty_tags",
+      "status": "active"
+    }
+  ],
+  "main_tag_attributes": [
+    {
+      "id": "main_attribute.orgasm",
+      "code": "orgasm",
+      "display_name": "Orgasm",
+      "status": "active",
+      "serialization": "suffix"
+    },
+    {
+      "id": "main_attribute.female",
+      "code": "female_",
+      "display_name": "Female action giver",
+      "status": "active",
+      "serialization": "prefix"
+    },
+    {
+      "id": "main_attribute.lesbian",
+      "code": "lesbian_",
+      "display_name": "Subject is action giver",
+      "status": "active",
+      "serialization": "prefix"
+    },
+    {
+      "id": "legacy_modifier.not",
+      "code": "not_",
+      "display_name": "Legacy not modifier",
+      "status": "compatibility_only",
+      "serialization": "prefix"
+    }
+  ],
+  "sub_tag_group_rules": {
+    "clothing_tags": {
+      "min_values": 0,
+      "max_values": null,
+      "status": "defined"
+    },
+    "corruption_level": {
+      "min_values": 0,
+      "max_values": 1,
+      "status": "repository_ui"
+    },
+    "participants": {
+      "min_values": 0,
+      "max_values": 1,
+      "status": "guide_and_repository"
+    },
+    "location_tags": {
+      "min_values": 0,
+      "max_values": 1,
+      "status": "repository_ui"
+    },
+    "thirdparty_tags": {
+      "min_values": 0,
+      "max_values": null,
+      "status": "cardinality_unresolved"
+    }
+  },
+  "clothing_actions": [
+    "remove_",
+    "strip_",
+    "tear_"
+  ],
+  "clothing_items": [
+    {
+      "id": "clothing_item.bra",
+      "code": "bra",
+      "display_name": "Bra",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.buttplug",
+      "code": "buttplug",
+      "display_name": "Buttplug",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.cheerleader_skirt",
+      "code": "cheerleader_skirt",
+      "display_name": "Cheerleader Skirt",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.cheerleader_top",
+      "code": "cheerleader_top",
+      "display_name": "Cheerleader Top",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.corset",
+      "code": "corset",
+      "display_name": "Corset",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.dress",
+      "code": "dress",
+      "display_name": "Dress",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.fishnet",
+      "code": "fishnet",
+      "display_name": "Fishnet",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.flats",
+      "code": "flats",
+      "display_name": "Flats",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.heels",
+      "code": "heels",
+      "display_name": "Heels",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.hoodie",
+      "code": "hoodie",
+      "display_name": "Hoodie",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.jacket",
+      "code": "jacket",
+      "display_name": "Jacket",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.jeans",
+      "code": "jeans",
+      "display_name": "Jeans",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.leggings",
+      "code": "leggings",
+      "display_name": "Leggings",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.lower",
+      "code": "lower",
+      "display_name": "Lower",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.onepiece",
+      "code": "onepiece",
+      "display_name": "Onepiece",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.outer",
+      "code": "outer",
+      "display_name": "Outer",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.panties",
+      "code": "panties",
+      "display_name": "Panties",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.pantyhose",
+      "code": "pantyhose",
+      "display_name": "Pantyhose",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.shirt",
+      "code": "shirt",
+      "display_name": "Shirt",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.shoes",
+      "code": "shoes",
+      "display_name": "Shoes",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.shorts",
+      "code": "shorts",
+      "display_name": "Shorts",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.skirt",
+      "code": "skirt",
+      "display_name": "Skirt",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.sneakers",
+      "code": "sneakers",
+      "display_name": "Sneakers",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.socks",
+      "code": "socks",
+      "display_name": "Socks",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.stockings",
+      "code": "stockings",
+      "display_name": "Stockings",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.transparent_dress",
+      "code": "transparent_dress",
+      "display_name": "Transparent Dress",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.transparent_panty",
+      "code": "transparent_panty",
+      "display_name": "Transparent Panty",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.transparent_upper",
+      "code": "transparent_upper",
+      "display_name": "Transparent Upper",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    },
+    {
+      "id": "clothing_item.upper",
+      "code": "upper",
+      "display_name": "Upper",
+      "description": "",
+      "status": "enabled",
+      "deprecated": false
+    }
+  ],
+  "legacy_values_for_review": [
+    {
+      "code": "pinch_nipples",
+      "reason": "Legacy database spelling; canonical new code is pinch_nipple."
+    },
+    {
+      "code": "solo_male",
+      "reason": "Excluded by approved new taxonomy; preserve imported values for review."
+    }
+  ]
+}

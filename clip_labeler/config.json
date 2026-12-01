@@ -1,0 +1,18 @@
+{
+  "application_name": "Clip Labeler & Dataset Builder",
+  "taxonomy_resource": "taxonomy/taxonomy_v2.json",
+  "dataset_quotas": {
+    "yolo_action_event": {
+      "max_storage_bytes": 5368709120,
+      "max_samples": 10000,
+      "warning_threshold": 0.8,
+      "minimum_free_bytes": 1073741824
+    },
+    "action_group_classifier": {
+      "max_storage_bytes": 5368709120,
+      "max_samples": 10000,
+      "warning_threshold": 0.8,
+      "minimum_free_bytes": 1073741824
+    }
+  }
+}

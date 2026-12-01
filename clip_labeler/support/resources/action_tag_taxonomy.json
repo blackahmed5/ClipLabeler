@@ -1,0 +1,584 @@
+{
+  "source": "Project owner supplied taxonomy in Codex task attachment",
+  "groups": [
+    {
+      "model_class": "action_group_cumshot",
+      "display_name": "Cumshot",
+      "ui_group": "Player Cumshots & Creampies",
+      "candidates": [
+        {
+          "label": "Player solo cumming",
+          "tag": "cumshot",
+          "subgroup": null
+        },
+        {
+          "label": "Cumming on thighs",
+          "tag": "cumshot_thighs",
+          "subgroup": null
+        },
+        {
+          "label": "Cumming on pussy",
+          "tag": "cumshot_pussy",
+          "subgroup": null
+        },
+        {
+          "label": "Creampie Pussy",
+          "tag": "creampie_pussy",
+          "subgroup": null
+        },
+        {
+          "label": "Cumming on ass",
+          "tag": "cumshot_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Creampie Ass",
+          "tag": "creampie_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Creampie Mouth/Cum in Mouth",
+          "tag": "creampie_mouth",
+          "subgroup": null
+        },
+        {
+          "label": "Cumming on Boobs",
+          "tag": "cumshot_boobs",
+          "subgroup": null
+        },
+        {
+          "label": "Cum In Panties",
+          "tag": "cum_in_panties",
+          "subgroup": null
+        },
+        {
+          "label": "Facial",
+          "tag": "facial",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_dildo_toy",
+      "display_name": "Dildo Toy",
+      "ui_group": "Buttplug Actions",
+      "candidates": [
+        {
+          "label": "Player Removing Buttplug",
+          "tag": "remove_buttplug",
+          "subgroup": null
+        },
+        {
+          "label": "Player inserting Buttplug",
+          "tag": "insert_buttplug",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_fingering",
+      "display_name": "Fingering",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Finger Ass",
+          "tag": "finger_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Finger Pussy",
+          "tag": "finger_pussy",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_intercourse",
+      "display_name": "Intercourse",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Anal Lesson",
+          "tag": "anal_lesson",
+          "subgroup": null
+        },
+        {
+          "label": "Vaginal Lesson",
+          "tag": "vaginal_lesson",
+          "subgroup": null
+        },
+        {
+          "label": "Fuck Boobs/Boobjob",
+          "tag": "fuck_boobs",
+          "subgroup": null
+        },
+        {
+          "label": "Fuck Ass",
+          "tag": "fuck_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Fuck Pussy",
+          "tag": "fuck_pussy",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_licking",
+      "display_name": "Licking",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Lick Ass",
+          "tag": "lick_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Lick Pussy",
+          "tag": "lick_pussy",
+          "subgroup": null
+        },
+        {
+          "label": "Rimjob",
+          "tag": "rimjob",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_manual_play",
+      "display_name": "Manual Play",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Playfully Slap Boobs",
+          "tag": "slap_boobs",
+          "subgroup": null
+        },
+        {
+          "label": "Pinch Nipples",
+          "tag": "pinch_nipple",
+          "subgroup": null
+        },
+        {
+          "label": "Grope Thighs",
+          "tag": "grope_thighs",
+          "subgroup": null
+        },
+        {
+          "label": "Grope Ass",
+          "tag": "grope_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Grope Pussy",
+          "tag": "grope_pussy",
+          "subgroup": null
+        },
+        {
+          "label": "Grope Boobs",
+          "tag": "grope_boobs",
+          "subgroup": null
+        },
+        {
+          "label": "Playfully Slap Ass",
+          "tag": "slap_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Spanking Ass",
+          "tag": "spank_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Paddle Ass",
+          "tag": "paddle_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Wedgie",
+          "tag": "wedgie",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_manual_stim",
+      "display_name": "Manual Stim",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Girl Masturbating",
+          "tag": "masturbate",
+          "subgroup": null
+        },
+        {
+          "label": "Tease Asshole",
+          "tag": "tease_ass",
+          "subgroup": null
+        },
+        {
+          "label": "Tease Clit",
+          "tag": "tease_clit",
+          "subgroup": null
+        },
+        {
+          "label": "Grope Pussy",
+          "tag": "grope_pussy",
+          "subgroup": null
+        },
+        {
+          "label": "Girl Aroused Reaction",
+          "tag": "girl_aroused_reaction",
+          "subgroup": null
+        },
+        {
+          "label": "Handjob",
+          "tag": "handjob",
+          "subgroup": null
+        },
+        {
+          "label": "Girl Teasing Ass/Pussy",
+          "tag": "tease_lower",
+          "subgroup": null
+        },
+        {
+          "label": "Fucking Thighs/Thighjob",
+          "tag": "fuck_thighs",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_oral",
+      "display_name": "Oral",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Oral Lesson",
+          "tag": "oral_lesson",
+          "subgroup": null
+        },
+        {
+          "label": "Kissing",
+          "tag": "kiss",
+          "subgroup": null
+        },
+        {
+          "label": "Blowjob",
+          "tag": "blowjob",
+          "subgroup": null
+        },
+        {
+          "label": "Use Mouth",
+          "tag": "use_mouth",
+          "subgroup": null
+        },
+        {
+          "label": "Suck Fingers",
+          "tag": "suck_fingers",
+          "subgroup": null
+        },
+        {
+          "label": "Suck Nipples",
+          "tag": "suck_nipples",
+          "subgroup": null
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    },
+    {
+      "model_class": "action_group_undress",
+      "display_name": "Undress",
+      "ui_group": null,
+      "candidates": [
+        {
+          "label": "Player Removing Outer",
+          "tag": "remove_outer",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Upper",
+          "tag": "remove_upper",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Bra",
+          "tag": "remove_bra",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Lower",
+          "tag": "remove_lower",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Panties",
+          "tag": "remove_panties",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Socks",
+          "tag": "remove_socks",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Shoes",
+          "tag": "remove_shoes",
+          "subgroup": "Player Removing Clothing"
+        },
+        {
+          "label": "Player Removing Dress",
+          "tag": "remove_dress",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Leotard/Onepiece",
+          "tag": "remove_onepiece",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Shirt",
+          "tag": "remove_shirt",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Jeans",
+          "tag": "remove_jeans",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Leggings",
+          "tag": "remove_leggings",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Skirt",
+          "tag": "remove_skirt",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Shorts",
+          "tag": "remove_shorts",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Stockings",
+          "tag": "remove_stockings",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Pantyhose",
+          "tag": "remove_pantyhose",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Sneakers",
+          "tag": "remove_sneakers",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Heels",
+          "tag": "remove_heels",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Player Removing Flats(Shoes)",
+          "tag": "remove_flats",
+          "subgroup": "Player Removing Specific"
+        },
+        {
+          "label": "Girl Removing Outer",
+          "tag": "strip_outer",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Upper",
+          "tag": "strip_upper",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Bra",
+          "tag": "strip_bra",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Lower",
+          "tag": "strip_lower",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Panties",
+          "tag": "strip_panties",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Socks",
+          "tag": "strip_socks",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Shoes",
+          "tag": "strip_shoes",
+          "subgroup": "Girl Self-Removing Clothing"
+        },
+        {
+          "label": "Girl Removing Dress",
+          "tag": "strip_dress",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Leotard/Onepiece",
+          "tag": "strip_onepiece",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Shirt",
+          "tag": "strip_shirt",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Jeans",
+          "tag": "strip_jeans",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Leggings",
+          "tag": "strip_leggings",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Skirt",
+          "tag": "strip_skirt",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Shorts",
+          "tag": "strip_shorts",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Stockings",
+          "tag": "strip_stockings",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Girl Removing Pantyhose",
+          "tag": "strip_pantyhose",
+          "subgroup": "Girl Self-Removing Specific"
+        },
+        {
+          "label": "Player Tear Outer",
+          "tag": "tear_outer",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Upper",
+          "tag": "tear_upper",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Bra",
+          "tag": "tear_bra",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Lower",
+          "tag": "tear_lower",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Panties",
+          "tag": "tear_panties",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Socks",
+          "tag": "tear_socks",
+          "subgroup": "Player Tearing Clothing"
+        },
+        {
+          "label": "Player Tear Dress",
+          "tag": "tear_dress",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Leotard/Onepiece",
+          "tag": "tear_onepiece",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Shirt",
+          "tag": "tear_shirt",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Jeans",
+          "tag": "tear_jeans",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Leggings",
+          "tag": "tear_leggings",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Skirt",
+          "tag": "tear_skirt",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Shorts",
+          "tag": "tear_shorts",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Stockings",
+          "tag": "tear_stockings",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Player Tear Pantyhose",
+          "tag": "tear_pantyhose",
+          "subgroup": "Player Tearing Specific"
+        },
+        {
+          "label": "Girl flashing boobs",
+          "tag": "flash_boobs",
+          "subgroup": "Player Tearing Specific",
+          "mapping_status": "provisional_owner_decision"
+        },
+        {
+          "label": "Girl flashing pussy",
+          "tag": "flash_pussy",
+          "subgroup": "Player Tearing Specific",
+          "mapping_status": "provisional_owner_decision"
+        },
+        {
+          "label": "Girl flashing ass",
+          "tag": "flash_ass",
+          "subgroup": "Player Tearing Specific",
+          "mapping_status": "provisional_owner_decision"
+        }
+      ],
+      "mapping_status": "owner_supplied_manual_taxonomy",
+      "fine_grained_automated_prediction_supported": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+ai:
+  review_threshold: 0.75
+  yolo:
+    weights_path: "yolo/checkpoints/best.pt"
+    confidence_threshold: 0.25
+  action:
+    experimental_inference_enabled: true
+    crop_input_format_confirmed: false
+    sample_positions: []
+    sample_interval_seconds: 4
+    refinement_window_seconds: 2
+    refinement_interval_seconds: 0.5
+  cnn:
+    input_shape: [224, 224, 3]
+    asset_model_path: "asset/checkpoints/asset_classifier.pth"
+    action_model_path: "action/checkpoints/action_classifier.pth"
+    asset_class_map_path: "asset/class_maps/asset_class_map.json"
+    action_class_map_path: "action/class_maps/action_class_map.json"

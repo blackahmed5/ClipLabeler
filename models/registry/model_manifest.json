@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "application": "ClipLabeler",
+  "migration_id": "phase2a_model_migration",
+  "copy_date_utc": "2026-11-30T21:50:37.396667+00:00",
+  "models": {
+    "yolo": {
+      "model_id": "yolo",
+      "task": "object_detection",
+      "checkpoint": "yolo/checkpoints/best.pt",
+      "sha256": "57449664aa24427c703770ae155a361da252f26be4840242aae95f3017df58ea",
+      "size_bytes": 22523946,
+      "architecture": "Ultralytics YOLO",
+      "class_count": 32,
+      "class_map": "yolo/class_maps/yolo_class_map.json",
+      "class_map_sha256": "656830d404e28d5ffca1e10813f4f3565e76fefb0819fcfd9b31236e0e832b46",
+      "input_contract": "uint8 BGR frame",
+      "preprocessing": "Ultralytics native letterbox",
+      "metadata_ultralytics_version": "8.3.204",
+      "installed_ultralytics_version": "8.0.186",
+      "compatibility": "technical_load_verified_with_installed_runtime",
+      "compatibility_metadata_note": "Checkpoint metadata reports Ultralytics 8.3.204; installed Ultralytics 8.0.186 loaded and ran the synthetic inference successfully.",
+      "technical_load_verified": true,
+      "synthetic_inference_verified": true,
+      "class_order_verified": true,
+      "semantic_validation": "not_performed",
+      "source_location": "F:\\My Tools\\New folder\\Girl Packer1\\ai\\models\\best.pt",
+      "source_sha256": "57449664aa24427c703770ae155a361da252f26be4840242aae95f3017df58ea",
+      "destination_location": "yolo/checkpoints/best.pt",
+      "verification": "source_and_destination_hash_verified",
+      "storage_scope": "project_local",
+      "checkpoint_sha256": "57449664aa24427c703770ae155a361da252f26be4840242aae95f3017df58ea",
+      "checkpoint_size_bytes": 22523946
+    },
+    "action": {
+      "model_id": "action",
+      "task": "action_group_classification",
+      "checkpoint": "action/checkpoints/action_classifier.pth",
+      "sha256": "58624b3756c79fac0cb41dd94d36bea3533e69afe7359a2ac0187e9f45ce68ef",
+      "size_bytes": 44805003,
+      "class_map": "action/class_maps/action_class_map.json",
+      "class_map_sha256": "71e261be64fd6fca4a40a1647194c408b19f7caea53f63660065b9c8caa3947a",
+      "class_count": 9,
+      "architecture": "torchvision ResNet-18 state_dict",
+      "input_contract": "224x224 RGB",
+      "preprocessing": "Resize 256, CenterCrop 224, ToTensor, ImageNet normalization",
+      "inference_state": "experimental_unvalidated",
+      "crop_input_format_confirmed": false,
+      "class_map_version": "action_group_frame_v1:1",
+      "source_location": "F:\\My Tools\\New folder\\Girl Packer1\\ai\\models",
+      "source_checkpoint_sha256": "58624b3756c79fac0cb41dd94d36bea3533e69afe7359a2ac0187e9f45ce68ef",
+      "source_class_map_sha256": "71e261be64fd6fca4a40a1647194c408b19f7caea53f63660065b9c8caa3947a",
+      "destination_location": "action/checkpoints/action_classifier.pth",
+      "verification": "source_and_destination_hash_verified",
+      "technical_load_verified": true,
+      "state_dict_strict_load_verified": true,
+      "synthetic_inference_verified": true,
+      "class_order_verified": true,
+      "semantic_validation": "not_performed",
+      "storage_scope": "project_local",
+      "checkpoint_sha256": "58624b3756c79fac0cb41dd94d36bea3533e69afe7359a2ac0187e9f45ce68ef",
+      "checkpoint_size_bytes": 44805003
+    }
+  },
+  "runtime_versions": {
+    "python": "3.11",
+    "ultralytics": "8.0.186",
+    "torch": "2.0.1+cpu",
+    "torchvision": "0.15.2+cpu",
+    "opencv": "4.8.1"
+  },
+  "storage_root": "models",
+  "project_local_storage_migration": "phase2a2_project_local_storage",
+  "datasets": {
+    "root": "models/datasets",
+    "owners": {
+      "yolo": "yolo_action_event/",
+      "action": "action_group_classifier/"
+    },
+    "existing_datasets_found_in_appdata": false
+  }
+}
